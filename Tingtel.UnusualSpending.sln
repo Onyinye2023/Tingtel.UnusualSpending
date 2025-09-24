@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tingtel.UnusualSpending.Domain", "Tingtel.UnusualSpending.Domain\Tingtel.UnusualSpending.Domain.csproj", "{EAC285B1-DE38-4783-94AA-82C6CFE4370E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tingtel.UnusualSpending.Application", "Tingtel.UnusualSpending.Application\Tingtel.UnusualSpending.Application.csproj", "{E2818348-808E-415B-BA9E-29014392B314}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tingtel.UnusualSpending.Infrastructure", "Tingtel.UnusualSpending.Infrastructure\Tingtel.UnusualSpending.Infrastructure.csproj", "{35F895D0-C437-4B30-83DD-FDD99CFD9E59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tingtel.UnusualSpending.Console", "Tingtel.UnusualSpending.Console\Tingtel.UnusualSpending.Console.csproj", "{9F11BF8A-5B4D-4A84-A2BC-4941A0242208}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tingtel.UnusualSpending.Application.Tests", "Tingtel.UnusualSpending.Application.Tests\Tingtel.UnusualSpending.Application.Tests.csproj", "{2432770A-DE85-4F67-B459-65E9D8D2EE4B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{11F242D4-3281-46AF-9851-4B370062BBFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EAC285B1-DE38-4783-94AA-82C6CFE4370E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EAC285B1-DE38-4783-94AA-82C6CFE4370E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EAC285B1-DE38-4783-94AA-82C6CFE4370E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EAC285B1-DE38-4783-94AA-82C6CFE4370E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E2818348-808E-415B-BA9E-29014392B314}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2818348-808E-415B-BA9E-29014392B314}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2818348-808E-415B-BA9E-29014392B314}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2818348-808E-415B-BA9E-29014392B314}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35F895D0-C437-4B30-83DD-FDD99CFD9E59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35F895D0-C437-4B30-83DD-FDD99CFD9E59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35F895D0-C437-4B30-83DD-FDD99CFD9E59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35F895D0-C437-4B30-83DD-FDD99CFD9E59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F11BF8A-5B4D-4A84-A2BC-4941A0242208}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F11BF8A-5B4D-4A84-A2BC-4941A0242208}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F11BF8A-5B4D-4A84-A2BC-4941A0242208}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F11BF8A-5B4D-4A84-A2BC-4941A0242208}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2432770A-DE85-4F67-B459-65E9D8D2EE4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2432770A-DE85-4F67-B459-65E9D8D2EE4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2432770A-DE85-4F67-B459-65E9D8D2EE4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2432770A-DE85-4F67-B459-65E9D8D2EE4B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{EAC285B1-DE38-4783-94AA-82C6CFE4370E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{E2818348-808E-415B-BA9E-29014392B314} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{35F895D0-C437-4B30-83DD-FDD99CFD9E59} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{9F11BF8A-5B4D-4A84-A2BC-4941A0242208} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{2432770A-DE85-4F67-B459-65E9D8D2EE4B} = {11F242D4-3281-46AF-9851-4B370062BBFE}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B5C31C37-241F-4A12-981B-3EF2DD24F335}
+	EndGlobalSection
+EndGlobal

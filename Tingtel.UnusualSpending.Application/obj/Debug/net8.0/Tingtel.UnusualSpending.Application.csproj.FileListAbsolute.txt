@@ -1,0 +1,15 @@
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\bin\Debug\net8.0\Tingtel.UnusualSpending.Application.deps.json
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\bin\Debug\net8.0\Tingtel.UnusualSpending.Application.dll
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\bin\Debug\net8.0\Tingtel.UnusualSpending.Application.pdb
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\bin\Debug\net8.0\Tingtel.UnusualSpending.Domain.dll
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\bin\Debug\net8.0\Tingtel.UnusualSpending.Domain.pdb
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\obj\Debug\net8.0\Tingtel.UnusualSpending.Application.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\obj\Debug\net8.0\Tingtel.UnusualSpending.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\obj\Debug\net8.0\Tingtel.UnusualSpending.Application.AssemblyInfoInputs.cache
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\obj\Debug\net8.0\Tingtel.UnusualSpending.Application.AssemblyInfo.cs
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\obj\Debug\net8.0\Tingtel.UnusualSpending.Application.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\obj\Debug\net8.0\Tingtel..8E61C1D5.Up2Date
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\obj\Debug\net8.0\Tingtel.UnusualSpending.Application.dll
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\obj\Debug\net8.0\refint\Tingtel.UnusualSpending.Application.dll
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\obj\Debug\net8.0\Tingtel.UnusualSpending.Application.pdb
+C:\Users\user\OneDrive\Documents\Tingtel.UnusualSpending\Tingtel.UnusualSpending.Application\obj\Debug\net8.0\ref\Tingtel.UnusualSpending.Application.dll
