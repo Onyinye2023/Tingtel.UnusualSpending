@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "K/J68eQ7cGU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\OneDrive\\Documents\\Tingtel.UnusualSpending\\Tingtel.UnusualSpending.Application\\Tingtel.UnusualSpending.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
