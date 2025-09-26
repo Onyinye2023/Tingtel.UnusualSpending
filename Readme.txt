@@ -1,42 +1,78 @@
-# Tingtel Unusual Spending Alert
+Tingtel Unusual Spending Alert System
 
-## Overview
-This project implements the "NotifyUsersOfUnusualSpendingMonthly" service for Tingtel's backend engineering exercise. The service identifies users with at least 50% higher spending in any category for the current month compared to the previous month and sends notifications via their preferred channel (SMS, email, or push notification). The solution is written in C# targeting .NET 8, with a focus on clean code, testability, and infrastructure independence.
+Overview
+This solution implements the core logic for detecting and notifying users about unusual spending patterns across different categories. The system compares monthly spending data and sends notifications via users' preferred channels when unusual increases (50% or more) are detected.
 
-### Design
-The solution follows a clean architecture with:
-- **Domain Layer**: Defines models ("Payment", "User", "NotificationMessage", "SpendingComparisonResult") and Enums ("Category", "NotificationChannel").
-- **Application Layer**: Contains the core use case ("NotifyUsersOfUnusualSpendingMonthlyService", "NotificationComposer", "SpendingCalculator") and interfaces for external dependencies ("IPaymentRepository", "INotificationSender", "INotificationIdempotencyService", 'ISpendingCalculator", "IUserRepository").
-- **Tests**: Unit tests using xUnit and Moq cover success paths, no unusual spending, missing contact info, and zero previous month spend.
+Design Approach
+The application follows a clean architecture pattern with clear separation of concerns:
 
-Key features:
-- **Idempotency**: Tracks processed periods to prevent duplicate notifications.
-- **Abstraction**: All infrastructure (data access, notifications) is abstracted behind interfaces for testability.
-- **Validation**: Skips notifications for users with missing contact info.
+Domain Layer: Contains business models (User, Payment, SpendingComparisonResult) and enums (Category, NotificationChannel)
 
-### Assumptions and Limitations
-- Assumes "DateTime" is provided to determine the current month.
-- Users have valid contact information for their preferred channels
-- If previous month's spending is zero, any positive spending is considered unusual.
-- Logging for missing contact info is not implemented, as it’s out of scope.
-- Does not handle partial months or time zones explicitly.
-- Uses USD formatting without currency conversion
-- Basic error handling - production would need retry strategies
-- Notification message format follows the provided example.
-- No artificial delays (e.g., `Task.Delay`) were added, as the exercise focuses on application logic and assumes efficient processing without rate-limiting requirements.
+Application Layer: Core business logic and use cases (NotifyUsersOfUnusualSpendingMonthly, SpendingCalculator, NotificationComposer)
 
-### Building and Running
-1. **Prerequisites**: .NET 8 SDK
-2. **Build**: "dotnet build"
-3. **Run Tests**: "dotnet test"
+Infrastructure Layer: Mock implementations for external dependencies
 
-### AI Tool Usage
-I used Grok 3 (created by xAI) to assist with Code completion and suggestions.
- 
-All business logic, architecture decisions, and implementation details were personally designed and implemented.
+Console Application: Entry point with dependency injection setup
 
-The AI tool was used purely as a productivity enhancer for repetitive coding patterns.
+Key design decisions:
 
-### Submission
-The submission is a clean source code archive without build artifacts.
+All infrastructure dependencies abstracted behind interfaces for testability
 
+Idempotency handling prevents duplicate notifications
+
+Clear separation between business logic and infrastructure concerns
+
+Focused exclusively on the core use case as requested
+
+Building and Running
+
+Prerequisites
+.NET 8.0 SDK or later
+
+Build the Solution
+dotnet build
+
+Run Tests
+dotnet test
+
+Assumptions and Limitations
+
+Assumptions
+-The service runs once per month for all users
+-Payments are stored with accurate category information
+-Users have valid contact information for their preferred channels
+-The system processes data in a consistent timezone
+
+
+Limitations
+-In-Memory Storage: Mock implementations reset when application restarts
+-Error Handling: Basic error handling - production would need retry strategies
+-Scalability: No pagination for large user bases
+-Internationalization: No currency conversion or localization support
+
+
+Edge Cases Handled
+-Zero previous month spending (treated as 100% increase)
+-Exact 50% threshold matches
+-Users with no payments in either month
+-Duplicate notification prevention through idempotency
+
+
+Edge Cases Not Handled
+-Negative spending (refunds)
+-Category changes between months
+-Partial month data (if run mid-month)
+
+AI Tools Usage
+Tools Used: Grok 3 (created by xAI)
+
+How Used:
+-Code completion and suggestions for repetitive patterns
+-Test method scaffolding generation
+-Suggestions for common coding patterns
+
+Human Contribution:
+All business logic, architectural decisions, test scenarios, and implementation details were personally designed and implemented. The AI tool was used purely as a productivity enhancer for boilerplate code, similar to how IntelliSense would be used.
+
+Submission
+This submission contains clean source code without build artifacts, focused exclusively on the core "NotifyUsersOfUnusualSpendingMonthly" use case as specified in the requirements.
