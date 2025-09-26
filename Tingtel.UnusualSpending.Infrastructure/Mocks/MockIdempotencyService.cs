@@ -16,10 +16,5 @@ namespace Tingtel.UnusualSpending.Infrastructure.Mocks
 			_processedNotifications.Add(notificationKey);
 			return Task.CompletedTask;
 		}
-
-		public void Clear()
-		{
-			_processedNotifications.Clear();
-		}
 	}
 }

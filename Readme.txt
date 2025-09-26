@@ -23,6 +23,7 @@ Key features:
 - Uses USD formatting without currency conversion
 - Basic error handling - production would need retry strategies
 - Notification message format follows the provided example.
+- No artificial delays (e.g., `Task.Delay`) were added, as the exercise focuses on application logic and assumes efficient processing without rate-limiting requirements.
 
 ### Building and Running
 1. **Prerequisites**: .NET 8 SDK

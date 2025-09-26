@@ -4,7 +4,7 @@ using Tingtel.UnusualSpending.Domain.Models;
 
 namespace Tingtel.UnusualSpending.Application.Services
 {
-	public class SpendingCalculator : ISpendingCalculator
+	public class SpendingCalculatorService : ISpendingCalculator
 	{
 		public List<SpendingComparisonResult> CompareSpending(List<Payment> currentMonthPayments, List<Payment> previousMonthPayments)
 		{

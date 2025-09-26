@@ -8,14 +8,8 @@ namespace Tingtel.UnusualSpending.Infrastructure.Mocks
 		private readonly List<NotificationMessage> _sentNotifications = new();
 		public IReadOnlyList<NotificationMessage> SentNotifications => _sentNotifications.AsReadOnly();
 
-		public async Task<bool> SendNotificationAsync(NotificationMessage notification)
+		public Task<bool> SendNotificationAsync(NotificationMessage notification)
 		{
-			await Task.Delay(10);
-
-			if (notification.UserId == 999)
-				return false;
-
-			_sentNotifications.Add(notification);
 
 			foreach (var channel in notification.Channels)
 			{
@@ -25,12 +19,9 @@ namespace Tingtel.UnusualSpending.Infrastructure.Mocks
 				Console.WriteLine("---");
 			}
 
-			return true;
-		}
+			_sentNotifications.Add(notification);
 
-		public void ClearSentNotifications()
-		{
-			_sentNotifications.Clear();
+			return Task.FromResult(true);
 		}
 	}
 }

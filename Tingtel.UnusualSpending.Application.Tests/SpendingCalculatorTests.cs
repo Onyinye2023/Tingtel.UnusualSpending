@@ -7,7 +7,7 @@ namespace Tingtel.UnusualSpending.Tests
 {
 	public class SpendingCalculatorTests
 	{
-		private readonly SpendingCalculator _calculator = new SpendingCalculator();
+		private readonly SpendingCalculatorService _calculator = new SpendingCalculatorService();
 
 		[Fact]
 		public void CompareSpending_WhenNoUnusualSpending_ReturnsEmptyList()

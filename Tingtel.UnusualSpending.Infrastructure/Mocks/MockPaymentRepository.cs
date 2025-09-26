@@ -41,16 +41,14 @@ namespace Tingtel.UnusualSpending.Infrastructure.Mocks
 			};
 		}
 
-		public async Task<List<Payment>> GetPaymentsByUserAndPeriodAsync(int userId, DateTime startDate, DateTime endDate)
+		public Task<List<Payment>> GetPaymentsByUserAndPeriodAsync(int userId, DateTime startDate, DateTime endDate)
 		{
-			await Task.Delay(10);
-
 			if (_userPayments.TryGetValue(userId, out var payments))
 			{
-				return payments.Where(p => p.Date >= startDate && p.Date <= endDate).ToList();
+				return Task.FromResult(payments.Where(p => p.Date >= startDate && p.Date <= endDate).ToList());
 			}
 
-			return new List<Payment>();
+			return Task.FromResult(new List<Payment>());
 		}
 	}
 }

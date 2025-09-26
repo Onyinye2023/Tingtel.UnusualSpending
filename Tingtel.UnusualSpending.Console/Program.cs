@@ -27,7 +27,7 @@ namespace Tingtel.UnusualSpending.Console
 					services.AddScoped<IUserRepository, MockUserRepository>();
 					services.AddScoped<IPaymentRepository, MockPaymentRepository>();
 					services.AddScoped<INotificationSender, MockNotificationSender>();
-					services.AddScoped<ISpendingCalculator, SpendingCalculator>();
+					services.AddScoped<ISpendingCalculator, SpendingCalculatorService>();
 					services.AddScoped<INotificationIdempotencyService, MockIdempotencyService>();
 					services.AddScoped<NotifyUsersOfUnusualSpendingMonthly>();
 
